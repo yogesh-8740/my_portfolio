@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-project",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Website - Full Stack (HTML/CSS/JS + Node.js/Express + MySQL)",
+  "private": true,
+  "scripts": {
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev"
+  },
+  "author": "Yogesh Kumar",
+  "license": "MIT"
+}
